@@ -8,7 +8,7 @@ our $VERSION = '0.19';
 use Carp qw( croak );
 use List::Util 1.33 qw( any );
 use Package::Stash;
-use Params::Util qw( _HASH0 );
+use Params::SomeUtil qw( _HASH0 );
 use Sub::Install;
 use Sub::Util qw( set_subname );
 

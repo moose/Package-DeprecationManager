@@ -1,5 +1,11 @@
 {{$NEXT}}
 
+- Switch from Params::Util to Params::SomeUtil. The XS version of
+  Params::Util::_HASH0 accepts blessed hash references, so whether a blessed
+  hash was accepted as -deprecations depended on how Params::Util was
+  installed. Blessed hash references are now consistently rejected, as
+  documented.
+
 0.18     2023-02-19
 
 - Use Sub::Util instead of Sub::Name, which is part of Scalar-List-Utils,
